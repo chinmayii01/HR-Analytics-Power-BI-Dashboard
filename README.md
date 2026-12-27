@@ -69,3 +69,10 @@ Interested in Data Analytics, Business Intelligence, and Data Visualization.
 **Tool Used:** Microsoft Power BI
 
 ⭐ Thank you for visiting this repository!
+
+## Connect With Me
+
+- LinkedIn: [Connect with me on LinkedIn](www.linkedin.com/in/chinmayi-s-294793375)
+- GitHub: [Explore my projects](https://github.com/chinmayii01)
+
+Aspiring Data Analyst | Excel | SQL | Power BI | Python
