@@ -4,7 +4,8 @@ An interactive HR Analytics Dashboard built using Microsoft Power BI to analyze 
 
 ## 📊 Dashboard Preview
 
-<img width="1150" height="642" alt="Screenshot 2026-12-27 102831" src="https://github.com/user-attachments/assets/84c40b36-ca80-4782-a75a-1760622073d5" />
+<img width="1151" height="643" alt="HR_Analysis page" src="https://github.com/user-attachments/assets/a78ead98-9ddd-450e-9d10-e621045f6c3a" />
+
 
 ---
 
